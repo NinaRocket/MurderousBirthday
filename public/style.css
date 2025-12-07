@@ -1,0 +1,149 @@
+:root {
+  --bg: #0b0b10;
+  --card-bg: #181820;
+  --accent: #c0392b;
+  --accent-soft: #f4d03f;
+  --text: #f7f7f7;
+  --muted: #bbbbc5;
+  --claimed: #3c3c4a;
+  --radius: 10px;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #25253a 0, #050509 40%, #000 100%);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.site-header p {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+.status {
+  text-align: center;
+  padding: 0.5rem 1rem;
+  min-height: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--accent-soft);
+}
+
+main {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+  padding: 0 1rem;
+  flex: 1;
+}
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.character-card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.character-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(192, 57, 43, 0.18), transparent 55%);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.character-card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+}
+
+.character-card .description {
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+.claim-status {
+  font-size: 0.9rem;
+  margin: 0 0 0.8rem;
+  font-weight: 500;
+}
+
+.character-card .claim-btn {
+  align-self: flex-start;
+  border: none;
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--accent), #8e1b10);
+  color: #fff;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.15s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+}
+
+.character-card .claim-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.6);
+}
+
+.character-card .claim-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.character-card.claimed {
+  background: var(--claimed);
+  opacity: 0.85;
+}
+
+.character-card.claimed .claim-status {
+  color: var(--accent-soft);
+}
+
+.character-card.claimed .claim-btn {
+  display: none;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 1rem 1rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

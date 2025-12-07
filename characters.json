@@ -1,0 +1,166 @@
+[
+{
+  "id": "sierra-tango",
+  "name": "Sierra Tango",
+  "style": "Your knee-length black skirt, black tights and white blouse give you that 'officer on the beat' look, but those shoes don't look regulation. You're happy to demonstrate proper use of the handcuffs and baton that you carry at all times.",
+  "description": "I'm Sierra Tango, but you can call me Constable. Two facts are clear to me. One, there's been a murder. Two, somebody here is the killer. Three, as the highest ranking and indeed, only, police officer present I hereby take charge of this investigation. It's lucky Lord Heathcliff summoned me here tonight - I might have missed all the excitement! I spend all day every day trying to find a scrap of crime in this village and there's none. None! How is that even possible? If I can solve this, they might even let me back into the Met. Now, everyone line up. I'll be needing fingerprints, DNA samples and a confession, if you have one.",
+  "claimedBy": null,
+  "claimedAt": null
+},
+
+  {
+    "id": "rev-will-beedone",
+    "name": "Rev. Will Beedone",
+    "style": "You pair the traditional black shirt and dog collar with jeans to show you're hip and trendy. Your thick woollen cardigan keeps the church draughts out and you always have the Good Book to hand - or at least, a good book.",
+    "description": "I am Reverend Will Beedone. I wasn't planning to come here today but the Lord works in mysterious ways, much like my Sat Nav. Lord Heathcliff had few friends and many enemies, but I'm sure we can all agree that he's happy looking down on us, as he always has, from the other side. Sadly, when I arrived he was already dead so I don't see how I could be a suspect.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "professor-peacock",
+    "name": "Professor Peacock",
+    "style": "Tweed jacket, leather elbow pads, glasses and an armful of textbooks show you've got your academic on. Brown corduroy trousers and last year's Christmas jumper complete your look.",
+    "description": "Most of you already know me as Professor Peacock - the renowned academic, and frequent boardsitter of many examination authorities. I suppose you would say I was friends with Lord Heathcliff, in as much as I'd frequently back up his arguments, even though they were entirely baseless. In return, I remained his confidante in all matters fiscal and academic, but alas not estate planning. Recently I've been doing some research into some of you here and it appears that Lord Heathcliff had proper cause for concern.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "ned-sadler",
+    "name": "Ned Sadler",
+    "style": "You wear dark-grey trousers with a white shirt, open at the collar and rolled at the sleeves. Add to this a grey waistcoat, unbuttoned of course, a black cap, and a thin, loosely tied scarf around your neck. It gets chilly in the stables!",
+    "description": "I'm Ned, the stable boy. I think it was probably those aliens that dunnit. I'm sure I heard a UFO overhead a little while ago. How do you drown in a swimming pool and float at the same time? Life is a wonder. I should have saved him, but I was here, brushing the horses. They don't like it when their hair's all tangles.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "mrs-withering",
+    "name": "Mrs Withering",
+    "style": "Your old-fashioned high-necked black dress is perfect for a woman in your position. You keep your hair neatly tied in a bun but soften the look with an antique silver locket.",
+    "description": "I'm Mrs Withering and I look after this place. I'm the housekeeper which quite literally means I keep the house running. Without me this place would look like an overcooked melon in a microwave. Lord Heathcliff never really appreciated me in the way he should, but I kept slaving away for him. Not that I'm bitter, I'd actually rather he was still alive so I could give him a piece of my mind.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+    {
+    "id": "misty-visions",
+    "name": "Misty Visions",
+    "style": "You're a free spirit in floaty fabrics, adorned with scarves, belts, bangles and big earrings. You're often seen listening to unseen forces or reading strangers' palms.",
+    "description": "My name is Misty Visions and I am a psychic. I knew that Lord Heathcliff would die today - that's why I'm here. Well, that and he hired me for the party as a special wedding gift for his new wife. I know that Lord Heathcliff's sudden, violent death is upsetting which is why I'm offering a half-price tarot consultation with every palm reading I do tonight. Could Death be on the cards for you too?",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "lord-gardiner",
+    "name": "Lord Gardiner",
+    "style": "Your formal dinner jacket and tie is graced by the rather cumbersome crimson robe with white ermine trim you wear for special occasions. Rather messy grey hair tops your head, while your half-glasses balance precariously on your ruddy nose.",
+    "description": "I am the Lord Gardiner of Tunbridge Wells, protector of the common people, House of Lords residing. Lord Heathcliff and I go way back, so I'll miss beating him at golf every Friday afternoon. If I recall correctly, I was applying hot wax seals to some official government documents at the time of the murder, in Lord Heathcliff's sauna room.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "lady-gardiner",
+    "name": "Lady Gardiner",
+    "style": "Your floral dress is lovely, but the wellington boots you wear with it spoil the effect a little. Your wide-brimmed hat keeps the sun out of your eyes while you're working. Gardening gloves and a basket of flowers complete the look.",
+    "description": "I'm Lady Gardiner, landscape gardener and hedge trimming artist. Lord Heathcliff had commissioned me to carve some angels for the entrance to his maze, but I'm only halfway through so they currently look like bowties on rolling pins. Oh, if anyone trips over an electric hedge trimmer it's mine. It also has a temperamental on-off switch. As soon as I heard the terrible news I rushed to tell hubby, Lord Gardiner.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "inspector-denaux",
+    "name": "Inspector Denaux",
+    "style": "When not in disguise, you blend into the crowd with trilby hat, trench coat and moustache. A newspaper and magnifying glass give you something to hide behind if needed.",
+    "description": "Inspector Denaux, French detective, at your service. I'm not entirely sure how I became a suspect but clearly there must be a criminal genius in our midst! Lord Heathcliff invited me here to do one thing ... and I have briefly forgotten what that was. Nevertheless, there is a murder to be solved and I will do the solving! Firstly someone will need to point me in the direction of the crime scene. People say it was in the pool room but I cannot find it, only a room with a giant snooker table in it.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+    {
+    "id": "ginger-schnapps",
+    "name": "Ginger Schnapps",
+    "style": "You thought this was a formal affair, so you dressed accordingly in a black cocktail dress set-off by a glittering necklace and heels. Of course, you never go anywhere without your camera, which you use to shoot your fellow guests.",
+    "description": "I'm Ginger Schnapps. You probably recognise me as the one waving a camera in your face at the wedding. I'm also the bride's sister. You know, Em Fatale? The young, pretty one that just married Lord Heathcliff? I know it can be hard to keep track of all Heathcliff's wives. Anyway, that's why I'm here - sister of the bride, photographer at the wedding. It's a job really. So don't expect me to enjoy it.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "general-custard",
+    "name": "General Custard",
+    "style": "You're not in the military any more, but that doesn't stop you wearing your Army uniform, complete with medals. You always stand to attention with the help of a metal-tipped walking stick.",
+    "description": "I'm General Custard, ex-Army General and nowadays CEO of Jelly Security Services. \"We might wobble but we don't fall down.\" I was here on business today, although it's always been a pleasure to partake in the activities of the Manor. I'm sad to see old Heathcliff go, not least because he was a new client of ours.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "ford-escort",
+    "name": "Ford Escort",
+    "style": "You wear the formal chauffeur's uniform of grey suit and cap but have (fuel) injected it with driving gloves, moustache and aviator sunglasses. And your lucky fluffy dice, of course.",
+    "description": "I'm Lord Heathcliff's chauffeur, Ford Escort. It's a pretty boring job, so at the weekends I race for a Formula 3 team and they've just offered me a permanent position. When I'm not behind the wheel I'm usually getting paid to have dinner with nice ladies. I can't remember exactly where I was when Lord Heathcliff was killed but I was definitely in the manor somewhere. I don't see why I'm a suspect though, I'd just handed in my resignation.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "em-fatale",
+    "name": "Em Fatale",
+    "style": "With smouldering eyes, red lips, and a dress that looks like it was poured on, you're always dressed to kill. A stylish clutch purse completes the look.",
+    "description": "I'm Em Fatale, Lord Heathcliff's wife - now a tragically young widow. I used to be an antiques dealer but I gave up my job after our recent wedding so I could focus on being a good wife. Fortunately for me, this place is full of delightful antiques, from meerkat memorabilia to McDonalds happy meal toys. His Lordship had excellent taste - as is clearly evident from his choice of spouse.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+    {
+    "id": "doctor-fumbles",
+    "name": "Doctor Fumbles",
+    "style": "Your white coat, stethoscope and pocketful of tongue depressors are all you need to play doctor - oh, as well as an alarming collection of pointy instruments.",
+    "description": "I'm Doctor Fumbles, and when I proclaim someone dead they'd better not bloomin' well get up again. I'm sure Lord Heathcliff was a good man but he was also an enormous strain on NHS resources. I arrived earlier today after his ninth phone call to my surgery complaining about a headache. I was on my way to prescribe him two paracetamol and a piece of my mind when he was suddenly declared dead by the butler. A butler, I tell you, with no formal training! For all we know he's alive and well and onto his fifth lap in the pool by now!",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "dee-minor",
+    "name": "Dee Minor",
+    "style": "You're dressed to perform in a simple but striking cocktail dress rebelliously paired with leggings and avant-garde footwear. You love to wear musically themed accessories.",
+    "description": "Hello, I'm Dee Minor. I'm a classically trained concert violinist. You'll have to excuse me, I'm quite nervous. I'm not used to standing in front of people without a violin in my hands but my Stradivarius has been... mislaid. I'd just removed all the strings so I could put new ones on and when I turned around, it had vanished. I'm very sorry about Lord Heathcliff - I mean, I'm not saying sorry because I killed him! I just didn't know him at all and I'm sorry for anyone who did.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "cinders",
+    "name": "Cinders",
+    "style": "Your maid's uniform consists of a little black dress, white apron and fishnets but sometimes you're just more comfortable in your rags. Either way, you're never without your feather duster.",
+    "description": "I'm Cinders. Most of you know that I've worked here for the last five years as a maid. What you don't know is that Lord Heathcliff was my father, although there's a funny story about him not knowing he had a daughter and me just turning up, but I'll save that for later. I'm sure you're all thinking I bumped him off for the inheritance but I haven't seen the will and knowing him he probably left it all to his cat anyway. Besides, at the time of the murder, I was picking apples in the orchard.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+    "id": "butler",
+    "name": "The Butler",
+    "style": "Smartly dressed in immaculate suit tails and white gloves, you're rarely seen without a little silver tray, polishing cloth, and superior sneer.",
+    "description": "I am the Butler, at your service. I don't really do the murder thing. I did visit His Lordship in the pool prior to his murder but I was not the culprit. I was actually outside talking to the gardener about something of a personal nature which I'd rather not discuss with you all here now.",
+    "claimedBy": null,
+    "claimedAt": null
+  },
+  {
+  "id": "buck-shott",
+  "name": "Buck Shott",
+  "style": "Working outdoors is no excuse not to be smart, so you’re always dressed in a green shirt and tie, with a tweed jacket, flat cap, and rifle to match. If you’re not wearing a kilt, then your britches are tucked into your knee-length socks.",
+  "description": "Ma name’s Buck Shott and I’m the gamekeeper here at Heathcliff Manor, which means I’m responsible for keeping filthy poachers off my land - I mean, Lord Heathcliff’s land. I also take care of the wee bunnies and pheasants and deer. I love to watch them play in the misty mornings. And when Mammy bakes them up in a pie, aye, they taste good too.",
+  "claimedBy": null,
+  "claimedAt": null
+},
+{
+  "id": "blanche-batters",
+  "name": "Blanche Batters",
+  "style": "Your pinafore and apron are dusted with flour (like the rest of you). You’re always hot and bothered so keep your hair covered and your sleeves rolled - to show off your tattoos!",
+  "description": "I’m Blanche Batters, the cook, and I do all the heavy lifting around here - by which I mean baking, boning, beating, and bashing steaks with a meat tenderizer. I was trained by the best and meanest teachers - mainly my mother, may she rest in pieces, and Arson Annie, who showed me how to flambé. I didn’t have much to do with Lord Heathcliff - I think he was too scared to visit the kitchen - but I’m sad he’s dead: he never once criticised my cooking. Anyway, at the time of the murder I was in the kitchen roasting His Lordship’s banana.",
+  "claimedBy": null,
+  "claimedAt": null
+},
+{
+  "id": "annette-hititova",
+  "name": "Annette Hititova",
+  "style": "You’re usually seen sporting a little white tennis dress and trainers - unless your dress is in the wash, in which case you opt for leggings, t-shirt and tracksuit jacket. In either case, you’re never without your racquet and a few balls.",
+  "description": "I’m Lord Heathcliff’s tennis coach, Annette Hititova. I’ve been teaching him for months so I’ll be sad now he’s gone. He’d almost got the hang of how to hold the racquet too. I was in the tanning room when I heard the news. I remember hearing my tears fizzle on the sunbed. Oh well, onwards and upwards. Anyone for tennis after this ghastly business is out of the way?",
+  "claimedBy": null,
+  "claimedAt": null
+}
+
+
+
+]
